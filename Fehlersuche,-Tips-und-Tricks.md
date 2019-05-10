@@ -1,0 +1,17 @@
+## Bekannte Probleme und Workarrounds
+
+### Client-PCs werden nicht gefunden
+
+1. Der erforderliche Windows-Remotemanagement-Service wird zeitverzögert gestartet. Bitte nach dem Starten der Client-PCs zwei, drei Minuten warten. Am Client - PC prüfen, ob der Windows-Remotemanagement-Dienst aktiv ist. Ggf. Firewall deaktivieren und mit ECMan erneut scannen.
+2. Ping funktioniert? Wenn ja ist unter Umständen das Setup-Skript nicht auf den Client-PCs installiert.
+
+### Client-PCs werden gefunden und rot markiert
+
+1. "Frisch erstellte" Client-PCs haben zwar den student-Benutzer, aber noch kein HOME-Verzeichnis für diesen angelegt. Im Tooltip für den rot hinterlegten PC erscheint `STATE_STUDENT_ACCOUNT_NOT_READY`. Erstmaliges Anmelden mit dem student-Benutzer und erneutes Scannen des Netzwerks löst das Problem.
+2. Als Hostname wird `invalid remote user--` angezeigt: Die Zugangsdaten für Remotemanagement-Benutzer stimmen nicht. Fragen Sie den Ersteller der Client-Images.
+
+### Blauer Startbildschirm statt Photo mit Kandidatennamen
+
+Client-PCs zeigen (manchmal) blauen Schirm statt Kandidatennamen nach dem Starten, und es ist nicht der *Blue Screen of Death*.
+
+Bugfix für Windows-Problem: auf "anderer Nutzer anmelden" klicken, dann wird das Hintergrundbild für den Anmeldebildschirm neu geladen und der Kandidatenname erscheint.
