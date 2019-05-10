@@ -2,7 +2,7 @@
 
 ### Client-PCs werden nicht gefunden
 
-1. Der erforderliche Windows-Remotemanagement-Service wird zeitverzögert gestartet. Bitte nach dem Starten der Client-PCs zwei, drei Minuten warten. Am Client - PC prüfen, ob der Windows-Remotemanagement-Dienst aktiv ist. Ggf. Firewall deaktivieren und mit ECMan erneut scannen.
+1. Der erforderliche **Windows-Remotemanagement** Dienst startet stark **zeitverzögert**. Bitte nach dem Starten der Client-PCs zwei, drei Minuten warten. Am Client - PC prüfen, ob der Windows-Remotemanagement-Dienst aktiv ist. Ggf. Firewall deaktivieren und mit ECMan erneut scannen.
 2. Ping funktioniert? Wenn ja ist unter Umständen das Setup-Skript nicht auf den Client-PCs installiert.
 
 ### Client-PCs werden gefunden und rot markiert
