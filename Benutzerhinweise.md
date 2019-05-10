@@ -15,16 +15,16 @@ Beim Start vom ECMan wird automatisch das lokale Netzwerk gescannt, an dem der P
 
 **Achtung:** Client-PCs brauchen nach dem Einschalten einige Minuten, bis der erforderliche Remoteverwaltungsdienst aktiv ist. Das kann die Ursache sein, falls nach dem Scan keine oder nur wenige Client-PCs erkannt werden.
 
-![](http://git-orca.hopto.org/sven/ECMan/raw/1aa95daecf80c23991d4aa2b97ea2a4a87f795e4/screenshots_doku/clients_detected_noname.png)
+![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_detected_noname.png)
 
 ### Kandidatennamen vergeben
 Die Zuweisung der Kandidatennamen zu den Client-PCs funktioniert, indem die Namen (z.B. aus einer Excel-Liste) in das Kandidaten-Tab kopiert werden und danach die Schaltfläche *Kandidatennamen zuweisen* betätigt wird. Exisitierende Konfigurationen werden nur überschrieben, wenn die entsprechende Checkbox ausgewählt ist. 
 
-![](http://git-orca.hopto.org/sven/ECMan/raw/1aa95daecf80c23991d4aa2b97ea2a4a87f795e4/screenshots_doku/clients_naming.png)
+![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_naming.png)
 
 Die Reihenfolge der Zuordnung von PC und Kandidatennamen ist im Batch-Modus nicht steuerbar. Dafür kann das Kontextmenü der LB-Clients einzeln genutzt werden.
 
-![](http://git-orca.hopto.org/sven/ECMan/raw/1aa95daecf80c23991d4aa2b97ea2a4a87f795e4/screenshots_doku/clients_detected_named.png)
+![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_detected_named.png)
 
 Das erfolgreiche Setzen der Kandidatennamen wird im ECMan-Hauptfenster angezeigt. Auf den Client-PCs werden die Kandidatennamen nach *Neustart* (siehe [*Weitere Features*](http://git-orca.hopto.org/sven/ECMan/wiki/Benutzerhinweise#neustart-bzw-herunterfahren-der-clients)) bzw. An- und Abmelden auf dem Login-Bildschirm angezeigt. 
 
@@ -33,17 +33,17 @@ Das erfolgreiche Setzen der Kandidatennamen wird im ECMan-Hauptfenster angezeigt
 
 Prüfungsdaten werden per Vorgabe von (versteckten) Netzwerk-Freigaben aufgespielt. Die Auswahl erfolgt nach *Prüfungs auswählen* mit dem unten abgebildeten Wizard. 
 
-![](http://git-orca.hopto.org/sven/ECMan/raw/1aa95daecf80c23991d4aa2b97ea2a4a87f795e4/screenshots_doku/select_examwizard1.png)
+![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/select_examwizard1.png)
 
 Nach korrekter Eingabe vom Benutzernamen und Passwort wird das eigentliche aufzuspielende Modul auf der rechten Seite des Dialogs ausgewählt:
 
-![](http://git-orca.hopto.org/sven/ECMan/raw/1aa95daecf80c23991d4aa2b97ea2a4a87f795e4/screenshots_doku/select_examwizard2.png)
+![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/select_examwizard2.png)
 
 ### Prüfung einspielen
 
 Hier wird der eigentlich Kopierprozess für alle ausgewählten Client-PCs gestartet. Ist alles korrekt verlaufen werden die Clients wie abgebildet gelb hinterlegt, im Fehlerfall sind die Clients rot.
 
-![](http://git-orca.hopto.org/sven/ECMan/raw/1aa95daecf80c23991d4aa2b97ea2a4a87f795e4/screenshots_doku/clients_deployed_success.png)
+![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_deployed_success.png)
 
 USB-Massenspeicher und Webzugriff wird - sofern nicht abgewählt - automatisch mit gesperrt. Mit beiden Optionen dauert der Einspielvorgang deutlich länger.
 
@@ -55,7 +55,7 @@ Prüfungsergebnisse werden per Vorgabe auf (versteckten) Netzwerk-Freigaben **f�
 
 **Hinweis:** ECMan erstellt den zugehörigen Modulordner auf dem Ziellaufwerk selbst.
 
-![](http://git-orca.hopto.org/sven/ECMan/raw/1aa95daecf80c23991d4aa2b97ea2a4a87f795e4/screenshots_doku/clients_retrival_error_tooltip.png)
+![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_retrival_error_tooltip.png)
 
 Nach Auswahl der Klasse (auf der rechten Seite des Dialogs) beginnt der Kopierprozess. Alle Dateien vom Desktop der Clients werden gespeichert, solange Anzahl und Grösse der Dateien unterhalb der konfigurierten Grenzen liegt. Andernfalls wird nichts kopiert und ein Fehler ausgegeben.
 
