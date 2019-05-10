@@ -1,4 +1,7 @@
 # Willkommen im ECMan - Wiki
+
+ECMan steht als Abkürzung für ExamClient-Manager und dient zum Konfigurieren und Abholen von Prüfungsdaten von Windows10 basierten Clients.
+
 ## Benutzerhinweise
 
 * [Benutzungshinweise](https://github.com/greenorca/ECMan/wiki/Benutzerhinweise)
