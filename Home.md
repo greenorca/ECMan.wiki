@@ -2,7 +2,7 @@
 ## Benutzerhinweise
 
 * [Benutzungshinweise](https://github.com/greenorca/ECMan/wiki/Benutzerhinweise)
-* [Erstellen spezieller Prüfungskonfigurationen](https://github.com/greenorca/ECMan/wiki/Anleitungen+zum+Erstellen+spezieller+Pr%25C3%25BCfungskonfigurationen)
+* [Erstellen spezieller Prüfungskonfigurationen](https://github.com/greenorca/ECMan/wiki/Anleitungen-zum-Erstellen-spezieller-Pr%C3%BCfungskonfigurationen)
 * [Fehlersuche, Tips und Tricks](https://github.com/greenorca/ECMan/wiki/Fehlersuche%252C+Tips+und+Tricks)
 
 ## Installationshinweise
