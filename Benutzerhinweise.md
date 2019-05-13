@@ -5,10 +5,21 @@
 Beim erstmaligen Start der ECMan-Software sieht man zunächst das Konfigurationsmenü. Darin werden wichtige Einstellungen konfiguriert:
 
 1. Name und Passwort des Remote-Administrators für die Clients (winrm, `***`)
-2. Name des Client-Users (normalerweise `student`)
+2. Standard-Login der Kandidaten (normalerweise `student`)
 3. maximale Anzahl Dateien und Gesamtgrösse der Lösungen
+4. URL für Online-Wiki
 
 Die Konfigurationsdatei wird als versteckte Datei im HOME-Verzeichnis des ECMan-Benutzers gespeichert. Die Sicherheit dieses Verzeichnisses vor unbefugtem Zugriff wird vorausgesetzt.
+
+## Standard-Ablauf
+
+1. Client-PCs erkennen
+2. Client-PCs auswählen
+2. Kandidatennamen vergeben
+3. Prüfungsverzeichnis vom Netzlaufwerk auswählen
+3. Prüfungen zu Clients kopieren, ggf. Netzwerk sperren
+4. Prüfungsergebnisse auf Netzlaufwerk kopieren
+
 
 ### Client-PCs erkennen
 Beim Start vom ECMan wird automatisch das lokale Netzwerk gescannt, an dem der PC aktuell angeschlossen ist. Der Scan kann nicht unterbrochen werden. Sind mehrere Netzwerkkarten mit dem Internet verbunden, kann das *richtige* IP-Netzwerk auch manuell eingegeben werden.
