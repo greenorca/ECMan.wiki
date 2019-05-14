@@ -94,4 +94,10 @@ Der Inhalt der HOME-Verzeichnisse wird automatisch beim Kopieren der Prüfungsda
 
 Die Daten einzelner PCs löschen Sie über den Menüpunkt *LB-Daten zurücksetzen* auf der entsprechenden Client-PC Schaltfläche. 
 
-### 
+### Ausführen einzelner Powershell-Befehle
+
+Öffnen Sie die Remote-Powershell im Kontextmenü eines Client-PC. In der Remote-Powershell können einzelne Powershell-Kommandos an einzelne Client-PCs abgesetzt werden. Das oberse Textfeld enhält die bisher eingebenen Befehle und die Ausgaben bzw. Antworten des Cient-PCs. Im mittleren Feld können Powershell-Befehle eingegeben werden. In der unteren ComboBox finden Sie einfache Beispiel-Kommandos.
+
+![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/remote_shell.png)
+
+**Tip:** Erweitern Sie die Beispiel-Kommandos im der Datei *ps_samples.txt* in *scripts*-Ordner. Jede Zeile in dieser Datei enthält eine Kurzbeschreibung und den Befehl.
