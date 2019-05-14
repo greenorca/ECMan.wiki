@@ -37,13 +37,11 @@ Anhand dieser Anleitung wird auf Windows-Systemen aus den Qython-Quellen eine au
 2. im Terminal ins Wurzelverzeichnis vom ECMan wechseln, dann folgendes Kommando ausführen:
 
     ```
-    pyinstaller -i images\green_orca.ico --add-data .\scripts;.\scripts ECMan.py
+    pyinstaller -i images\green_orca.ico --add-data .\scripts;.\scripts --add-data .\help;.\help ECMan.py
     ```
 3. das Kompilat befindet sich im Unterordner *dist* und kann auf beliebige WIN10-PCs portiert werden.
 
 ## Mit GUI: auto-pi-to-exe
-
-1. Zusätzlich zu den o.g. pip-Packeten wird der `pyinstaller` benötigt:
 
     ```
     pip install auto-pi-to-exe
