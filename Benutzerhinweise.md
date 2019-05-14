@@ -5,10 +5,21 @@
 Beim erstmaligen Start der ECMan-Software sieht man zunächst das Konfigurationsmenü. Darin werden wichtige Einstellungen konfiguriert:
 
 1. Name und Passwort des Remote-Administrators für die Clients (winrm, `***`)
-2. Name des Client-Users (normalerweise `student`)
+2. Standard-Login der Kandidaten (normalerweise `student`)
 3. maximale Anzahl Dateien und Gesamtgrösse der Lösungen
+4. URL für Online-Wiki
 
 Die Konfigurationsdatei wird als versteckte Datei im HOME-Verzeichnis des ECMan-Benutzers gespeichert. Die Sicherheit dieses Verzeichnisses vor unbefugtem Zugriff wird vorausgesetzt.
+
+## Standard-Ablauf
+
+1. Client-PCs erkennen
+2. Client-PCs auswählen
+2. Kandidatennamen vergeben
+3. Prüfungsverzeichnis vom Netzlaufwerk auswählen
+3. Prüfungen zu Clients kopieren, ggf. Netzwerk sperren
+4. Prüfungsergebnisse auf Netzlaufwerk kopieren
+
 
 ### Client-PCs erkennen
 Beim Start vom ECMan wird automatisch das lokale Netzwerk gescannt, an dem der PC aktuell angeschlossen ist. Der Scan kann nicht unterbrochen werden. Sind mehrere Netzwerkkarten mit dem Internet verbunden, kann das *richtige* IP-Netzwerk auch manuell eingegeben werden.
@@ -18,11 +29,11 @@ Beim Start vom ECMan wird automatisch das lokale Netzwerk gescannt, an dem der P
 ![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_detected_noname.png)
 
 ### Kandidatennamen vergeben
-Die Zuweisung der Kandidatennamen zu den Client-PCs funktioniert, indem die Namen (z.B. aus einer Excel-Liste) in das Kandidaten-Tab kopiert werden und danach die Schaltfläche *Kandidatennamen zuweisen* betätigt wird. Exisitierende Konfigurationen werden nur überschrieben, wenn die entsprechende Checkbox ausgewählt ist. 
+Die Zuweisung der Kandidatennamen zu den Client-PCs funktioniert, indem man die Namen (z.B. aus einer Excel-Liste) in das Kandidaten-Tab kopiert und danach die Schaltfläche *Kandidatennamen zuweisen* betätigt. Exisitierende Konfigurationen werden überschrieben, wenn die entsprechende Checkbox ausgewählt ist. Eine Fehlermeldung reklamiert, wenn die Namensliste länger ist als die Anzahl ausgewählter Client-PCs.
 
 ![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_naming.png)
 
-Die Reihenfolge der Zuordnung von PC und Kandidatennamen ist im Batch-Modus nicht steuerbar. Dafür kann das Kontextmenü der LB-Clients einzeln genutzt werden.
+Die Reihenfolge der Zuordnung von PC und Kandidatennamen ist im Batch-Modus nicht steuerbar. Einzelne Kandidatennamen können über das Kontextmenü der LB-Clients gesetzt werden.
 
 ![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_detected_named.png)
 
@@ -35,7 +46,7 @@ Prüfungsdaten werden per Vorgabe von (versteckten) Netzwerk-Freigaben aufgespie
 
 ![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/select_examwizard1.png)
 
-Nach korrekter Eingabe vom Benutzernamen und Passwort wird das eigentliche aufzuspielende Modul auf der rechten Seite des Dialogs ausgewählt:
+Nach korrekter Eingabe vom Benutzernamen und Passwort wird das gewünschte Prüfungsmodul auf der **rechten Seite des Dialogs** ausgewählt:
 
 ![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/select_examwizard2.png)
 
@@ -57,7 +68,7 @@ Prüfungsergebnisse werden per Vorgabe auf (versteckten) Netzwerk-Freigaben **f�
 
 ![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_retrival_error_tooltip.png)
 
-Nach Auswahl der Klasse (auf der rechten Seite des Dialogs) beginnt der Kopierprozess. Alle Dateien vom Desktop der Clients werden gespeichert, solange Anzahl und Grösse der Dateien unterhalb der konfigurierten Grenzen liegt. Andernfalls wird nichts kopiert und ein Fehler ausgegeben.
+Nach Auswahl der Klasse (auf der **rechten Seite des Dialogfensters**) beginnt der Kopierprozess. Alle Dateien vom Desktop der Clients werden zip-komprimiert gespeichert, solange Anzahl und Grösse der Dateien unterhalb der konfigurierten Grenzen liegt. Andernfalls wird nichts kopiert und ein Fehler ins Protokoll geschrieben.
 
 Erfolgreich abgearbeitete Clients werden im ECMan wie abgebildet **grün** hinterlegt, im Fehlerfall sind Sie **rot**. 
 
@@ -83,3 +94,4 @@ Der Inhalt der HOME-Verzeichnisse wird automatisch beim Kopieren der Prüfungsda
 
 Die Daten einzelner PCs löschen Sie über den Menüpunkt *LB-Daten zurücksetzen* auf der entsprechenden Client-PC Schaltfläche. 
 
+### 
