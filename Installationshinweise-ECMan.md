@@ -25,8 +25,7 @@ python3 ECMan.py
 
 # Binärdistribution erstellen
 
-Anhand dieser Anleitung wird auf Windows-Systemen aus den Qython-Quellen eine ausführbare EXE für Windows generiert. 
-
+Anhand dieser Anleitung wird auf Windows 10-Systemen aus den Qython-Quellen eine ausführbare EXE für Windows generiert. 
 ## CLI-basiert
 
 1. Zusätzlich zu den o.g. pip-Packeten wird der `pyinstaller` benötigt:
@@ -39,7 +38,9 @@ Anhand dieser Anleitung wird auf Windows-Systemen aus den Qython-Quellen eine au
     ```
     pyinstaller -i images\green_orca.ico --add-data .\scripts;.\scripts --add-data .\help;.\help ECMan.py
     ```
-3. das Kompilat befindet sich im Unterordner *dist* und kann auf beliebige WIN10-PCs portiert werden.
+3. Das Kompilat befindet sich im Unterordner *dist* und kann auf beliebige WIN10-PCs portiert werden. **Hinweis:** Kompilat ist aus *normalen* Windows nicht ausführbar, wenn mit virtualisierten Win10 erstellt!
+
+**Zusatz:** Dieses Online-Wiki kann geclont und mit dem Shell-Skript *scripts/makedoc.sh* lokal in statische HTML-Hilfe konvertiert werden. Die erzeugten HTML-Dateien kopiert man in den *help*-Ordner. Dazu wird ein POSIX System und das *pandoc*-Package benötigt.
 
 ## Mit GUI: auto-pi-to-exe
 
