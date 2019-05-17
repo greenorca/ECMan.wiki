@@ -64,13 +64,17 @@ USB-Massenspeicher und Webzugriff wird - sofern nicht abgewählt - automatisch m
 
 Prüfungsergebnisse werden per Vorgabe auf (versteckten) Netzwerk-Freigaben **für die jeweilige Klasse** gespeichert. Die Auswahl erfolgt nach *Prüfungs auswählen* mit dem unten abgebildeten Wizard. 
 
-**Hinweis:** ECMan erstellt den zugehörigen Modulordner auf dem Ziellaufwerk selbst.
+![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/select_resultclass_wizard.png)
 
-![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_retrival_error_tooltip.png)
+**Hinweis:** ECMan erstellt den zugehörigen Modulordner auf dem Ziellaufwerk selbst.
 
 Nach Auswahl der Klasse (auf der **rechten Seite des Dialogfensters**) beginnt der Kopierprozess. Alle Dateien vom Desktop der Clients werden zip-komprimiert gespeichert, solange Anzahl und Grösse der Dateien unterhalb der konfigurierten Grenzen liegt. Andernfalls wird nichts kopiert und ein Fehler ins Protokoll geschrieben.
 
+![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_retrival_pending.png)
+
 Erfolgreich abgearbeitete Clients werden im ECMan wie abgebildet **grün** hinterlegt, im Fehlerfall sind Sie **rot**. 
+
+![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_retrival_error_tooltip.png)
 
 Bei Fehlern einzelner Clients lohnt sich ein Bick auf den dazugehörigen Tooltip. Dort finden sich detailierte Fehlermeldungen.
 
