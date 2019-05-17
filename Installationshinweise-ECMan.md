@@ -40,6 +40,7 @@ Anhand dieser Anleitung wird auf Windows 10-Systemen aus den Qython-Quellen eine
     ```
 3. Das Kompilat befindet sich im Unterordner *dist* und kann auf beliebige WIN10-PCs portiert werden. **Hinweis:** Kompilat ist aus *normalen* Windows nicht ausführbar, wenn mit virtualisierten Win10 erstellt!
 
+**Zusatz:** Dieses Online-Wiki kann geclont und mit dem Shell-Skript *scripts/makedoc.sh* lokal in statische HTML-Hilfe konvertiert werden. Die erzeugten HTML-Dateien kopiert man in den *help*-Ordner. Dazu wird ein POSIX System und das *pandoc*-Package benötigt.
 
 ## Mit GUI: auto-pi-to-exe
 
