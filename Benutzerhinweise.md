@@ -52,7 +52,7 @@ Nach korrekter Eingabe vom Benutzernamen und Passwort wird das gewünschte Prüf
 
 ### Prüfung einspielen
 
-Hier wird der eigentlich Kopierprozess für alle ausgewählten Client-PCs gestartet. Ist alles korrekt verlaufen werden die Clients wie abgebildet gelb hinterlegt, im Fehlerfall sind die Clients rot.
+Hier wird der eigentlich Kopierprozess für die ausgewählten Client-PCs gestartet. Ist alles korrekt verlaufen werden die Clients wie abgebildet gelb hinterlegt, im Fehlerfall sind die Clients rot.
 
 ![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_deployed_success.png)
 
