@@ -17,3 +17,11 @@ ECMan steht als Abkürzung für ExamClient-Manager und dient zum Konfigurieren u
 
 * [Programmierhinweise](https://github.com/greenorca/ECMan/wiki/Programmierhinweise)
 * [Testing](https://github.com/greenorca/ECMan/wiki/Testing)
+
+## Danksagung
+
+Herzlichen Dank an:
+* Kaderschulen-WISS für die finanzielle Unterstützung des Open-Source Projekts
+* Hansjörg Glauser fürs Projektmanagement
+* IT-Abteilung für die Zusammenarbeit hinsichtlich Prüfungsimages und Serverinfrastruktur
+* Markus Ruggiero für konstruktive fachliche Hinweise
