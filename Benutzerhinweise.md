@@ -14,7 +14,6 @@ Die Konfigurationsdatei wird als versteckte Datei im HOME-Verzeichnis des ECMan-
 ## Standard-Ablauf
 
 1. Client-PCs erkennen
-2. Client-PCs auswählen
 2. Kandidatennamen vergeben
 3. Prüfungsverzeichnis vom Netzlaufwerk auswählen
 3. Prüfungen zu Clients kopieren, ggf. Netzwerk sperren
@@ -28,8 +27,14 @@ Beim Start vom ECMan wird automatisch das lokale Netzwerk gescannt, an dem der P
 
 ![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_detected_noname.png)
 
+Nach dem Scan werden alle gefundenen Client-PCs automatisch ausgewählt (fette Schrift). Nicht benötigte PCs können per Klick auf die entsprechende Schaltfläche deaktiviert und heruntergefahren werden.
+
 ### Kandidatennamen vergeben
-Die Zuweisung der Kandidatennamen zu den Client-PCs funktioniert, indem man die Namen (z.B. aus einer Excel-Liste) in das Kandidaten-Tab kopiert und danach die Schaltfläche *Kandidatennamen zuweisen* betätigt. Exisitierende Konfigurationen werden überschrieben, wenn die entsprechende Checkbox ausgewählt ist. Eine Fehlermeldung reklamiert, wenn die Namensliste länger ist als die Anzahl ausgewählter Client-PCs.
+Vor dem Aufspielen der LB-Daten werden die Client-PCs benamt, um die Prüfungsergebnisse nacher den Kandidaten zuordnen zu können.
+
+Die Zuweisung der Kandidatennamen zu den Client-PCs funktioniert, indem man die Namen (z.B. aus einer Excel-Liste) in das Kandidaten-Tab kopiert und danach die Schaltfläche *Kandidatennamen zuweisen* betätigt. *Alternativ zu den Namen können auch fortlaufende Ziffern vergeben werden. Die Kandidaten müssen dann* **ihre** *Ziffer auf die ausgedruckte Prüfung schreiben.*
+
+Exisitierende Namenskonfigurationen werden überschrieben, wenn die entsprechende Checkbox ausgewählt ist. Eine Fehlermeldung reklamiert, wenn die Anzahl Namen nicht mit der Anzahl ausgewählter Client-PCs übereinstimmt.
 
 ![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_naming.png)
 
@@ -46,13 +51,13 @@ Prüfungsdaten werden per Vorgabe von (versteckten) Netzwerk-Freigaben aufgespie
 
 ![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/select_examwizard1.png)
 
-Nach korrekter Eingabe vom Benutzernamen und Passwort wird das gewünschte Prüfungsmodul auf der **rechten Seite des Dialogs** ausgewählt:
+Nach korrekter Eingabe vom Benutzernamen und Passwort wird das gewünschte Prüfungsmodul auf der **linken Seite des Dialogs** ausgewählt:
 
 ![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/select_examwizard2.png)
 
 ### Prüfung einspielen
 
-Hier wird der eigentlich Kopierprozess für die ausgewählten Client-PCs gestartet. Ist alles korrekt verlaufen werden die Clients wie abgebildet gelb hinterlegt, im Fehlerfall sind die Clients rot.
+Hier wird der eigentlich Kopierprozess für die ausgewählten Client-PCs gestartet. Ist alles korrekt verlaufen werden die Clients wie abgebildet **gelb** hinterlegt. Im Fehlerfall sind die Clients rot eingefärbt.
 
 ![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_deployed_success.png)
 
@@ -68,7 +73,7 @@ Prüfungsergebnisse werden per Vorgabe auf (versteckten) Netzwerk-Freigaben **f�
 
 **Hinweis:** ECMan erstellt den zugehörigen Modulordner auf dem Ziellaufwerk selbst.
 
-Nach Auswahl der Klasse (auf der **rechten Seite des Dialogfensters**) beginnt der Kopierprozess. Alle Dateien vom Desktop der Clients werden zip-komprimiert gespeichert, solange Anzahl und Grösse der Dateien unterhalb der konfigurierten Grenzen liegt. Andernfalls wird nichts kopiert und ein Fehler ins Protokoll geschrieben.
+Nach Auswahl der Klasse (auf der **linken Seite des Dialogfensters**) beginnt der Kopierprozess. Alle Dateien vom Desktop der Clients werden zip-komprimiert gespeichert, solange Anzahl und Grösse der Dateien unterhalb der konfigurierten Grenzen liegt. Andernfalls wird nichts kopiert und ein Fehler ins Protokoll geschrieben.
 
 ![](https://github.com/greenorca/ECMan/blob/master/screenshots_doku/clients_retrival_pending.png)
 
