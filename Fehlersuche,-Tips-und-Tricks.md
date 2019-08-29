@@ -1,5 +1,13 @@
 ## Bekannte Probleme und Workarrounds
 
+### Formular für Auswahl der Prüfungen "hängt" nach der Passwort-Eingabe 
+
+Dieses Verhalten wird oftmals durch Verbindungsprobleme oder "eingeschlafene" Fileserver verursacht. Prüfen Sie zunächst:
+1. Funktioniert der PING auf den Server?
+2. Können Sie sich per Windows-Explorer mit dem Server verbinden? (z.B. openshare)
+Beide Punkte müssen funktionieren, damit Sie mit ECMan arbeiten können. Im Fehlerfall wenden Sie sich bitte an die IT.
+Bei fehlerhafter Eingabe von  Benutzername bzw. Passwort wird eine entsprechende Fehlermeldung angezeigt.
+
 ### Client-PCs werden nicht gefunden
 
 1. Der erforderliche **Windows-Remotemanagement** Dienst startet stark **zeitverzögert**. Bitte nach dem Starten der Client-PCs zwei, drei Minuten warten. Am Client - PC prüfen, ob der Windows-Remotemanagement-Dienst aktiv ist. Ggf. Firewall deaktivieren und mit ECMan erneut scannen.
@@ -15,3 +23,4 @@
 Client-PCs zeigen (manchmal) blauen Schirm statt Kandidatennamen nach dem Starten, und es ist nicht der *Blue Screen of Death*.
 
 Bugfix für Windows-Problem: auf "anderer Nutzer anmelden" klicken, dann wird das Hintergrundbild für den Anmeldebildschirm neu geladen und der Kandidatenname erscheint.
+
