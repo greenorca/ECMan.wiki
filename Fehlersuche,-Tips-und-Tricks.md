@@ -3,8 +3,10 @@
 ### Formular für Auswahl der Prüfungen "hängt" nach der Passwort-Eingabe 
 
 Dieses Verhalten wird oftmals durch Verbindungsprobleme oder "eingeschlafene" Fileserver verursacht. Prüfen Sie zunächst:
+
 1. Funktioniert der PING auf den Server?
 2. Können Sie sich per Windows-Explorer mit dem Server verbinden? (z.B. openshare)
+
 Beide Punkte müssen funktionieren, damit Sie mit ECMan arbeiten können. Im Fehlerfall wenden Sie sich bitte an die IT.
 Bei fehlerhafter Eingabe von  Benutzername bzw. Passwort wird eine entsprechende Fehlermeldung angezeigt.
 
