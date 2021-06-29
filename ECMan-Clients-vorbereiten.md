@@ -22,3 +22,5 @@ Nach dem Ausführen des ConfigureRemotingForAnsible.ps1 Skripts auf dem Client-I
 
   ![](https://github.com/greenorca/ECMan/blob/master/client_scripts/ECManClient-disableRecentDocuments.png)
 
+4. administrativen Benutzer "verstecken": in Registry im Pfad `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon` einen neuen Schlüssel `SpecialAccounts` und darin den Schlüssel `UserList` hinzufügen. In der UserList den DWORD32-bit-Wert winrm hinzufügen. Wert auf 0 setzen.
+
